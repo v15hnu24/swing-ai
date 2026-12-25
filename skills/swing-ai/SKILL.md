@@ -13,6 +13,8 @@ Read [references/method.md](references/method.md) before explaining why a stock 
 
 ## Connect
 
+If the `swing-ai` MCP tools are available, use them instead of the commands below. They return the same answers.
+
 `SWING_API` is the address of a Swing AI server. If it is not set, ask the user for it; do not answer from memory or other sources instead.
 `SWING_KEY` is the user's own key, made in the app under Settings, API keys. On a 401, ask the user to create or check it. On a 429, wait the number of seconds given.
 

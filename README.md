@@ -6,7 +6,7 @@ and how far to trust the answers. The numbers come from the Swing AI app, not fr
 > **Status:** the app is not publicly available yet. The skill needs the address of a running Swing AI server, so for now this
 > repository is for reading the method. The app's code is private.
 >
-> The connector for Claude and other AI apps (MCP) is being built on the [`dev` branch](https://github.com/v15hnu24/swing-ai/tree/dev).
+> This is the development branch. It adds the [connector for Claude and other AI apps](mcp/README.md).
 
 ## The thinking
 
@@ -53,6 +53,10 @@ Then ask your agent:
 - "Which sector leader has already run on Indian mid caps, and which good companies are behind it?"
 - "How much of BEL is held on MTF?"
 - "Is Titan expensive for its sector, and is the crowd already in it?"
+
+## Connect an AI app
+
+[`mcp/`](mcp/README.md) is a small open-source connector (MCP). It gives Claude or another AI app 13 tools that call your Swing AI account.
 
 ## Credits
 
